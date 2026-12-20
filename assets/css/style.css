@@ -602,6 +602,11 @@ main {
   line-height: 1.6;
 }
 
+.timeline-text a {
+  display: inline;
+  color: var(--orange-yellow-crayola);
+}
+
 /**
  * skills 
  */
