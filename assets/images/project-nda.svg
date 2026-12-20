@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Client project under NDA">
+  <rect width="1200" height="600" fill="#202022"/>
+  <g fill="none" stroke="#ffdb70" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M545 235v-45a55 55 0 0 1 110 0v45"/>
+    <rect x="510" y="235" width="180" height="140" rx="22"/>
+    <path d="M600 290v30"/>
+  </g>
+  <text x="600" y="460" fill="#fafafa" font-family="Poppins, Arial, sans-serif" font-size="52" font-weight="600" text-anchor="middle">Client project</text>
+  <text x="600" y="520" fill="#d6d6d6" font-family="Poppins, Arial, sans-serif" font-size="34" text-anchor="middle">Details under NDA</text>
+</svg>

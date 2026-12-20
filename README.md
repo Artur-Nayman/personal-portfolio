@@ -1,6 +1,6 @@
 # 🎯 Artur Nayman – Personal Portfolio
 
-A clean, responsive personal portfolio website showcasing my work as a **Full-Stack Software Developer** based in Turku, Finland. Built with vanilla **HTML, CSS, and JavaScript**—no frameworks, just pure web fundamentals.
+A clean, responsive personal portfolio website showcasing my work as a **Software Engineer, Tech Lead and Scrum Master** based in Turku, Finland. Built with vanilla **HTML, CSS, and JavaScript**—no frameworks, just pure web fundamentals.
 
 ---
 
@@ -33,20 +33,22 @@ personal-portfolio/
 ## 💼 What I Showcase
 
 - **Full-Stack Web Applications** – Complete projects with React, Node.js, and PostgreSQL
-- **Client Websites** – Production-ready responsive sites for real business clients
-- **Python Automation** – Desktop apps, web scrapers, bots, and CLI tools
+- **Client Work** – Websites and a commercial project led as architecture lead and Scrum Master (under NDA)
+- **Desktop Apps & Plugins** – Electron, Tauri, .NET and Steam Deck plugins
+- **Python Automation** – Web scrapers, bots, and CLI tools
 - **Backend APIs** – REST API design with FastAPI, Express, and third-party integrations
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**: JavaScript, TypeScript, Python, C#, SQL, HTML, CSS  
-**Frontend**: React, responsive design, component architecture  
+**Languages**: TypeScript, JavaScript, Python, SQL, C#, PHP, HTML, CSS  
+**Frontend & Mobile**: React, React Native, TanStack Query, Tailwind CSS, WordPress  
 **Backend**: Node.js, Express, FastAPI, REST APIs  
-**Databases**: PostgreSQL, MySQL  
+**Databases**: PostgreSQL, MySQL, SQLite, MongoDB, Prisma ORM  
 **Automation**: Web scraping, API integrations (Telegram, Spotify, YouTube)  
-**Tools**: Git, GitHub, VS Code, Scrum
+**DevOps & Tools**: Docker, GitLab CI/CD, GitHub Actions, Linux, Git  
+**Management**: Project management (certified), Scrum, client communication
 
 ---
 
@@ -71,5 +73,5 @@ This project is open source and available for reference. Feel free to use it as 
 
 ---
 
-**Last Updated**: April 30, 2026  
+**Last Updated**: December 20, 2026  
 Thanks for visiting! 👋
