@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Artur the Full-Stack Sorcerer</title>
+<meta name="description" content="Artur Nayman as a fantasy character sheet: the same real experience, skills and projects, told as deeds, spells and quests.">
+<link rel="shortcut icon" href="../assets/images/logo.ico" type="image/x-icon">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500&family=Grenze:ital,wght@0,400;0,600;1,400&family=Ruslan+Display&family=Alegreya:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--night:#0d1534;--deep:#080e24;--moon:#e8eefc;--fox:#7ff0b8;--ember:#ff7350;--gold:#ffd66b;--ink:#111a3a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;color-scheme:dark;background:var(--night);color:var(--moon);font:19px/1.45 Grenze,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Grenze,Georgia,serif;font-weight:500;line-height:1;margin:0;overflow-wrap:anywhere}h2{font-size:clamp(38px,5vw,52px)}p{margin:0}
+.band{padding:clamp(40px,6vw,72px) max(16px,4vw)}.in{max-width:1200px;margin:auto}.lead{margin:8px 0 28px;max-width:62ch}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--ember);outline-offset:3px}i{color:inherit;opacity:.86}
+[lang=uk] body{font-family:Alegreya,Georgia,serif;font-size:18px}[lang=uk] :is(h1,h2,h3,.st strong,#die text){font-family:"Ruslan Display",Alegreya,Georgia,serif;line-height:1.08}[lang=uk] h2{font-size:clamp(32px,4.4vw,46px)}[lang=uk] .id h1{font-size:clamp(44px,7vw,82px)}[lang=uk] :is(.card,.sch,.q,.it) h3{font-size:25px}[lang=uk] .st h3{font-size:21px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@view-transition{navigation:auto}
+@keyframes portal{from{clip-path:circle(0 at 90% 8%)}to{clip-path:circle(150% at 90% 8%)}}
+::view-transition-old(root){animation:none}::view-transition-new(root){animation:portal .7s ease-in-out}
+@media (prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}
+.world{position:absolute;z-index:2;top:14px;left:max(16px,4vw);min-height:44px;padding:8px 16px;border:1px solid var(--moon);border-radius:4px;background:#080e24cc;font:600 17px/1.5 Alegreya,Georgia,serif;text-decoration:none}
+</style></head><body>
+<style>
+header{position:relative;min-height:min(780px,100svh);display:grid;align-items:end;overflow:hidden;background:linear-gradient(#070b20,#142456 70%,#1d3a63)}
+#scene{position:absolute;inset:0;width:100%;height:100%}
+.id{position:relative;padding:28px max(16px,4vw) 36px;width:min(100%,640px)}
+.id h1{font-size:clamp(54px,9vw,104px);line-height:.86}.id .cls{font-size:clamp(21px,2.6vw,27px);margin:12px 0 14px}.id p{max-width:50ch}
+.tags{display:flex;flex-wrap:wrap;gap:4px 22px;margin:16px 0 20px;padding:0;list-style:none}.tags b{color:var(--fox)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}.cta a{min-height:46px;padding:9px 18px;border-radius:4px;text-decoration:none;border:1px solid var(--moon)}.cta a:first-child{background:var(--fox);border-color:var(--fox);color:var(--ink);font-weight:600}
+@media(max-width:760px){header{min-height:0;padding-top:min(88vw,380px);background:#0a1029}#scene{height:min(104vw,450px);bottom:auto}.id{background:linear-gradient(#0a102900,#0a1029 70px)}}
+.lang{position:absolute;z-index:2;top:14px;right:max(16px,4vw);display:flex}.lang button{min-height:44px;min-width:52px;border:1px solid var(--moon);background:#080e24cc;font:600 17px Alegreya,Georgia,serif}.lang button:first-child{border-radius:4px 0 0 4px}.lang button:last-child{border-radius:0 4px 4px 0;border-left:0}.lang [aria-pressed=true]{background:var(--moon);color:var(--ink)}
+.aur{animation:sway 9s ease-in-out infinite alternate;transform-origin:50% 0}@keyframes sway{to{transform:skewX(-7deg) translateX(20px)}}
+</style>
+<header><a class="world" href="../">Back to reality</a><div class="lang" role="group" aria-label="Language / Мова"><button data-l="en" lang="en" aria-pressed="true">EN</button><button data-l="uk" lang="uk" aria-pressed="false">УКР</button></div><svg id="scene" viewBox="0 0 1200 780" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A sorcerer with a glowing staff and a fox companion under the northern lights, a castle behind">
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#7ff0b8" stop-opacity="0"/><stop offset=".75" stop-color="#7ff0b8" stop-opacity=".55"/><stop offset="1" stop-color="#5fd0e6" stop-opacity="0"/></linearGradient><radialGradient id="gl"><stop stop-color="#fff6cf"/><stop offset=".25" stop-color="#ffd66b" stop-opacity=".7"/><stop offset="1" stop-color="#ffd66b" stop-opacity="0"/></radialGradient><linearGradient id="fd"><stop offset=".3" stop-color="#000"/><stop offset=".62" stop-color="#fff"/></linearGradient><mask id="mk" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="780"><rect width="1200" height="780" fill="url(#fd)"/></mask></defs>
+<g fill="#dfe8ff"><circle cx="90" cy="90" r="2"/><circle cx="210" cy="190" r="1.5"/><circle cx="340" cy="60" r="2"/><circle cx="470" cy="150" r="1.4"/><circle cx="600" cy="70" r="2"/><circle cx="760" cy="60" r="1.6"/><circle cx="1010" cy="50" r="2"/><circle cx="1130" cy="130" r="1.6"/><circle cx="1090" cy="250" r="1.4"/></g>
+<g mask="url(#mk)"><g class="aur"><path d="M380 40C520 160 640 10 790 120S1020 60 1200 150V420C1050 300 960 400 820 330S560 380 380 270Z" fill="url(#a)"/><path d="M560 0C660 90 760 0 880 70S1080 20 1200 60V250C1080 200 980 270 860 210S660 260 560 170Z" fill="url(#a)" opacity=".8"/></g></g>
+<path d="M0 600Q160 520 330 560T700 520T1200 540V780H0Z" fill="#14224c"/>
+<g fill="#1f3264"><path d="M520 560V400h70v-22h10v12h10v-12h10v12h10v-12h10v22h16v-70h8v-14h12v14h14v-14h12v14h14v-14h12v14h8v230Z"/><path d="M730 560V430h110V360h8v-14h12v14h14v-14h12v14h14v-14h12v14h8v200Z"/></g><path d="M588 312l42-46 42 46Z" transform="translate(56 6)" fill="#8b3550"/>
+<g fill="#ffd66b"><path d="M682 370h12v20h-12zM620 450h10v16h-10zM772 470h10v16h-10zM872 400h12v20h-12z"/></g>
+<path d="M0 690Q200 620 460 660T900 620T1200 650V780H0Z" fill="#0a1130"/>
+<circle cx="1068" cy="298" r="120" fill="url(#gl)"/>
+<path d="M1060 330l12 0 16 390h-14Z" fill="#6b4326"/><path d="M1044 338q-14-46 22-66q38 20 22 66l-10-6q8-28-12-42q-20 14-12 42Z" fill="#8a5a34"/><circle cx="1067" cy="306" r="17" fill="#fff6cf"/><path d="M1062 299l-7 7 7 7M1072 299l7 7-7 7" stroke="#8b3550" stroke-width="3" fill="none"/>
+<path d="M944 418Q900 520 872 720H1064Q1052 520 1012 418Z" fill="#3b57b8"/><path d="M978 420Q1000 560 996 720H1064Q1052 520 1012 418Z" fill="#2a3f8f"/><path d="M950 470L930 720M1010 480L1024 720" stroke="#22357c" stroke-width="4"/>
+<path d="M1006 440Q1056 450 1080 474L1072 500Q1036 492 1000 500Z" fill="#4865cb"/><circle cx="1077" cy="488" r="12" fill="#e9b999"/>
+<path d="M950 440Q900 470 884 520L906 536Q932 510 962 506Z" fill="#4865cb"/><circle cx="892" cy="530" r="12" fill="#e9b999"/>
+<path d="M940 372Q940 428 978 432Q1016 428 1016 372Z" fill="#e9b999"/><path d="M978 372V432Q1016 428 1016 372Z" fill="#cc9676"/><path d="M961 404v3M993 404v3" stroke="#1a1430" stroke-width="5" stroke-linecap="round"/><path d="M968 419q10 6 20 0" stroke="#7c4631" stroke-width="3" fill="none"/>
+<path d="M938 372q-4 26 4 40l8-36ZM1018 372q4 26-4 40l-8-36Z" fill="#3a241c"/>
+<path d="M896 384Q978 348 1062 384Q978 402 896 384Z" fill="#7b2c49"/><path d="M930 370Q950 280 1010 230Q1004 262 1016 280L1030 372Q978 356 930 370Z" fill="#a23a5b"/><path d="M984 252Q1004 236 1010 230Q1004 262 1016 280L1030 372L1000 362Z" fill="#7b2c49"/><path d="M931 368Q978 352 1029 370L1028 358Q978 342 934 356Z" fill="#ffd66b"/>
+<path d="M822 556q34-22 62-2q28-20 62 2v-40q-34-18-62 0q-28-18-62 0Z" fill="#f3f6ff"/><path d="M884 516v38M834 528q20-8 38 0M834 540q20-8 38 0M896 528q20-8 38 0M896 540q20-8 38 0" stroke="#7286bd" stroke-width="3" fill="none"/>
+<g fill="none" stroke="#7ff0b8" stroke-width="4" stroke-linecap="round"><path d="M842 486q-10 0-8-12q0-8-8-8q8 0 8-8q-2-12 8-12M868 446q10 0 8 12q0 8 8 8q-8 0-8 8q2 12-8 12"/><path d="M906 486l12-34M926 468h0"/></g>
+<path d="M742 700q-44-6-60-50q34 22 66 12Q756 620 790 616L784 590 806 604 826 590 826 616Q846 628 838 640L822 648Q836 690 828 708H760Z" fill="#ff7350"/><path d="M790 660q4 30-2 48H760L742 700q30-8 48-40ZM682 650q10 14 24 20l-14 4Z" fill="#ffe9dc"/><circle cx="818" cy="626" r="3.5" fill="#1a1430"/><circle cx="838" cy="638" r="4" fill="#1a1430"/>
+</svg>
+<div class="id"><h1>Artur Nayman</h1><p class="cls">Full-Stack Sorcerer, level 8<br>Path of the Architect</p>
+<p>Bound to four tongues and one very long build log, he raises whole kingdoms from an empty repository: walls of TypeScript, gates of React, vaults of PostgreSQL. He speaks with clients as easily as with compilers.</p>
+<ul class="tags"><li><b>Guild</b> theFIRMA</li><li><b>Homeland</b> Turku, Finland</li><li><b>Alignment</b> Lawful Testable</li><li><b>Familiar</b> Fox of the northern lights</li></ul>
+<div class="cta"><a href="#raven">Send a raven</a><a href="#cards">See the deeds</a></div></div></header>
+<style>
+#stats{background:var(--fox);color:var(--ink)}.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.st button{display:grid;grid-template-columns:84px 1fr;gap:4px 16px;align-items:center;text-align:start;background:var(--ink);color:var(--moon);border:0;border-radius:6px;padding:14px 16px}.st button:hover{background:#1c2a5c}
+.st strong{grid-row:span 2;display:grid;place-items:center;height:92px;font:500 46px/1 "Grenze Gotisch",serif;color:var(--ink);background:var(--gold);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.st h3{font-size:28px;align-self:end}.st h3 .n{font:inherit;line-height:inherit}.st button>span{align-self:start;font-size:17px;line-height:1.3}
+#roll{display:flex;gap:18px;align-items:center;margin-top:22px;min-height:96px}#die{flex:none;width:92px;height:92px}#die text{font:500 34px "Grenze Gotisch",serif;fill:var(--moon)}#die.go{animation:sp .5s ease-out}@keyframes sp{from{transform:rotate(-320deg) scale(.6)}}#say{font-size:21px}
+</style>
+<section class="band" id="stats"><div class="in"><h2>Ability scores</h2><p class="lead">Scores are set for play. The evidence beside them is real. Pick an ability to roll a check.</p><div class="st" id="st"></div>
+<div id="roll"><svg id="die" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3 93 27v46L50 97 7 73V27Z" fill="#111a3a"/><path d="M50 3 78 66H22ZM7 27l15 39M93 27 78 66M50 97 22 66M50 97 78 66" fill="none" stroke="#7ff0b8" stroke-width="2" opacity=".6"/><text id="num" x="50" y="58" text-anchor="middle">20</text></svg><p id="say" role="status">The d20 waits.</p></div></div></section>
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px}
+.card{display:flex;flex-direction:column;background:var(--c);color:var(--ink);border-radius:16px;padding:10px;box-shadow:0 0 0 3px var(--deep),0 0 0 5px var(--c),0 18px 30px #0007;transition:transform .2s}.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card svg{display:block;width:100%;border-radius:8px 8px 0 0;background:var(--deep)}.card>div{flex:1;display:flex;flex-direction:column;gap:9px;background:#f4f7ff;border-radius:0 0 8px 8px;padding:15px 16px 14px}
+.card h3{font-size:30px}.card .r{display:flex;justify-content:space-between;font-size:16px;font-weight:600}.card .rw{margin-top:auto;padding-top:9px;border-top:2px solid var(--c);font-weight:600}
+</style>
+<section class="band" id="cards"><div class="in"><h2>Deeds of renown</h2><p class="lead">Six cards from his deck. The slanted words are the legend; the rest is the record.</p><div class="cards" id="cd"></div></div></section>
+<style>
+#book{background:var(--moon);color:var(--ink)}.sch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 44px}
+.sch h3{font-size:32px;padding-bottom:8px;border-bottom:3px solid var(--ink);display:flex;gap:12px;align-items:center}.sch svg{width:34px;height:34px;flex:none}
+.sch dl{margin:0}.sch dl div{padding:11px 0;border-bottom:1px solid #b9c6e6}.sch dt{font-weight:600;font-size:21px;line-height:1.2}.sch dd{margin:2px 0 0}.sch em{font-style:normal;color:#a3264b;font-weight:600}
+</style>
+<section class="band" id="book"><div class="in"><h2>The spellbook</h2><p class="lead">Six schools of magic. The true name of each spell is in red.</p><div class="sch" id="sc"></div></div></section>
+<style>
+#log{background:#8b2b4a}.q{list-style:none;margin:0;padding:0;position:relative}.q::before{content:"";position:absolute;left:19px;top:20px;bottom:30px;border-left:4px dotted var(--gold)}
+.q li{position:relative;padding:0 0 32px 60px;max-width:860px}.q li::before{content:"";position:absolute;left:3px;top:2px;width:36px;height:36px;background:var(--gold);clip-path:polygon(50% 0,62% 36%,100% 50%,62% 64%,50% 100%,38% 64%,0 50%,38% 36%)}.q li:last-child{padding-bottom:0}
+.q h3{font-size:32px}.q b{color:var(--gold);font-weight:600}.q p{margin-top:5px}
+</style>
+<section class="band" id="log"><div class="in"><h2>Quest log</h2><p class="lead">Newest first, with the titles and dates mortals use.</p><ol class="q" id="ql"></ol></div></section>
+<style>
+#forge{background:var(--deep)}.it{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 48px}.it article{padding:20px 0;border-top:1px solid #35457e}.it h3{font-size:31px}.it .k{color:var(--fox)}.it p{margin-top:5px}.it a{display:inline-block;padding-block:9px}
+#lore{background:var(--ember);color:var(--ink)}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 56px}#lore h2{font-size:40px;margin-bottom:12px}#lore ul{list-style:none;margin:0;padding:0}#lore li{padding:10px 0;border-top:1px solid #a63d22}
+</style>
+<section class="band" id="forge"><div class="in"><h2>Artifacts he forged</h2><p class="lead">Pick one up. Most of them come with the recipe.</p><div class="it" id="ar"></div></div></section>
+<section class="band" id="lore"><div class="in two"><div><h2>Academies and seals</h2><ul>
+<li><b>Bachelor of Engineering, ICT.</b> Turku University of Applied Sciences, 2023 to now, expected 2027. Software engineering and project management.</li><li><b>Foundation Certificate in Project Management.</b> Projektiammattilaiset PRY, 2026.</li><li><b>Full Stack Open.</b> University of Helsinki, 2025.</li><li><b>WordPress Specialist Course.</b> Metropolia UAS, 2025.</li><li><b>Vocational Qualification in ICT.</b> Turku Vocational Institute, 2019 to 2022.</li></ul></div>
+<div><h2>Tongues</h2><ul><li><b>Ukrainian</b>, native</li><li><b>Russian</b>, native</li><li><b>Finnish</b>, native level</li><li><b>English</b>, fluent</li></ul><p style="margin-top:22px"><b>Sworn witnesses.</b> Written recommendations from theFIRMA (2025, 2026) and a Turku UAS research lab (2026), available on request.</p></div></div></section>
+<style>
+#raven{display:grid;justify-items:center;text-align:center;background:var(--night)}#raven svg{width:min(260px,70vw)}#raven .lead{margin-inline:auto}#raven .cta{justify-content:center}
+</style>
+<footer class="band" id="raven"><svg viewBox="0 0 260 150" aria-hidden="true"><path d="M20 112Q90 100 118 66Q104 30 128 8Q150 34 156 58Q176 46 194 54L222 64 196 70Q184 100 146 108L96 124Z" fill="#35457e"/><path d="M118 66Q104 30 128 8Q150 34 156 58Q140 78 120 88Z" fill="#5a70bd"/><circle cx="194" cy="61" r="3" fill="#ffd66b"/><path d="M130 112l34 10-8 22-34-10Z" fill="#e8eefc"/><path d="M130 112l13 19 21-9" fill="none" stroke="#8b2b4a" stroke-width="3"/><circle cx="142" cy="129" r="5" fill="#ff7350"/></svg>
+<h2>Need a sorcerer in the party?</h2><p class="lead">Ravens are fed and rested. Tell him what needs building, or what is on fire.</p>
+<div class="cta"><a href="mailto:arturnaiman@gmail.com">arturnaiman@gmail.com</a><a href="https://www.linkedin.com/in/artur-nayman-98ba12200/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/Artur-Nayman" target="_blank" rel="noopener">GitHub</a><a href="../">Portfolio for mortals</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+const UK={
+"Artur Nayman": "Артур Найман",
+"Full-Stack Sorcerer, level 8": "Full-stack чаклун, 8 рівень",
+"Path of the Architect": "Шлях Архітектора",
+"Bound to four tongues and one very long build log, he raises whole kingdoms from an empty repository: walls of TypeScript, gates of React, vaults of PostgreSQL. He speaks with clients as easily as with compilers.": "Володар чотирьох мов і одного дуже довгого журналу збірки, він зводить цілі королівства з порожнього репозиторію: мури з TypeScript, брами з React, скарбниці з PostgreSQL. З клієнтами він розмовляє так само легко, як із компіляторами.",
+"Guild": "Гільдія",
+"Back to reality": "До реальності",
+"Homeland": "Рідний край",
+"Turku, Finland": "Турку, Фінляндія",
+"Alignment": "Світогляд",
+"Lawful Testable": "Законослухняний, з тестами",
+"Familiar": "Фамільяр",
+"Fox of the northern lights": "Лисиця північного сяйва",
+"Send a raven": "Надіслати крука",
+"See the deeds": "До подвигів",
+"Ability scores": "Характеристики",
+"Scores are set for play. The evidence beside them is real. Pick an ability to roll a check.": "Бали поставлено для гри, а докази поруч справжні. Обери характеристику й кинь кубик.",
+"The d20 waits.": "Кубик d20 чекає.",
+"Architecture": "Архітектура",
+"Spellcraft": "Чаротворство",
+"Diplomacy": "Дипломатія",
+"Leadership": "Лідерство",
+"Bug hunting": "Полювання на баги",
+"Stamina": "Витривалість",
+"Architecture lead on a commercial client project": "Провідний архітектор комерційного клієнтського проєкту",
+"Full-stack work in TypeScript, React, Node.js and PostgreSQL": "Full-stack розробка на TypeScript, React, Node.js і PostgreSQL",
+"3,000+ hours of professional interpreting": "Понад 3000 годин професійного усного перекладу",
+"Team output grew from 3–5 to 20+ features a month": "Команда почала випускати 20+ функцій на місяць замість 3–5",
+"Revived a broken production site in under a week": "Оживив зламаний робочий сайт менш ніж за тиждень",
+"Built a digital twin in a 48-hour hackathon": "Створив цифрового двійника на 48-годинному хакатоні",
+"A clean boundary appears between two modules. Nobody cries.": "Між двома модулями постає чітка межа. Ніхто не плаче.",
+"The diagram has gained a box labelled “misc”.": "На діаграмі з’явився квадратик із написом «різне».",
+"It compiles on the first try. Bards will not believe it.": "Компілюється з першої спроби. Барди не повірять.",
+"A semicolon goblin steals your afternoon.": "Гоблін крапки з комою краде в тебе пів дня.",
+"The client and the developers now want the same thing.": "Клієнт і розробники раптом хочуть одного й того самого.",
+"“Just one small change,” whispers the stakeholder.": "«Лише одна маленька правка», шепоче замовник.",
+"The party moves as one. The board turns green.": "Загін рухається як одне ціле. Дошка зеленіє.",
+"The daily stand-up enters its second hour.": "Щоденний стендап триває вже другу годину.",
+"The root cause steps out of the shadows, hands raised.": "Першопричина виходить із тіні з піднятими руками.",
+"It works on your machine. Only there.": "На твоїй машині працює. Тільки на ній.",
+"Hour 47. Still standing. Still committing.": "Сорок сьома година. Досі стоїть. Досі комітить.",
+"The coffee vessel is empty. Take a short rest.": "Чаша кави порожня. Час на короткий перепочинок.",
+"Deeds of renown": "Славетні подвиги",
+"Six cards from his deck. The slanted words are the legend; the rest is the record.": "Шість карт із його колоди. Курсивом записано легенду, решта є літописом.",
+"Legendary": "Легендарна",
+"Epic": "Епічна",
+"Rare": "Рідкісна",
+"Since AI Hackathon, 2026": "Хакатон Since AI, 2026",
+"Youpret, 2023 to 2026": "Youpret, 2023–2026",
+"The Twin of the Boiler Keep": "Двійник Котельної твердині",
+"In two days and nights they gave a room of iron a second soul.": "За дві доби вони дали залізній залі другу душу.",
+"Built an interactive digital twin from a raw 3D scan of a Valmet boiler room with team theMOLFARS, writing most of the code. It frames 414 objects, routes to the faulty device and diagnoses it with an AI copilot that cites its evidence.": "Разом із командою theMOLFARS створив інтерактивного цифрового двійника котельні Valmet із необробленого 3D-скану й написав більшу частину коду. Двійник виділяє 414 об’єктів, прокладає шлях до несправного пристрою і ставить діагноз за допомогою ШІ-помічника, який посилається на докази.",
+"Reward: 48 hours, 414 objects": "Нагорода: 48 годин, 414 об’єктів",
+"The Ever-Quickening Forge": "Кузня, що пришвидшується",
+"He did not swing the hammer faster. He rebuilt the forge.": "Він не махав молотом швидше. Він перебудував кузню.",
+"Leads Tarume, a commercial client project under NDA. Team output grew from 3–5 to 20+ features a month, and the project runs over a month ahead of schedule.": "Керує Tarume, комерційним клієнтським проєктом під NDA. Команда випускає 20+ функцій на місяць замість 3–5, а проєкт випереджає графік більш ніж на місяць.",
+"Reward: 20+ features each moon": "Нагорода: 20+ функцій щомісяця",
+"Champion of the Vibe Tourney": "Чемпіон Вайб-турніру",
+"Many prompted. One trophy left the arena, and it left with him.": "Промпти писали багато хто. Кубок з арени виніс він.",
+"Winner of theFIRMA Vibe-Coding Competition, working with Claude Code and Gemini.": "Переможець змагання з вайб-кодингу в theFIRMA, працював із Claude Code і Gemini.",
+"Reward: One golden trophy": "Нагорода: золотий кубок",
+"The Voice Between Realms": "Голос між світами",
+"Two peoples, one bridge, no word dropped in the river.": "Два народи, один міст, і жодне слово не впало в річку.",
+"3,000+ hours of Ukrainian–Finnish interpreting for healthcare, social services and government clients: confidential, high-pressure talks where accuracy mattered.": "Понад 3000 годин українсько-фінського перекладу для медицини, соціальних служб і державних установ: конфіденційні й напружені розмови, де важила точність.",
+"Reward: Trust in every room": "Нагорода: довіра в кожній кімнаті",
+"Warden of the Five-Week Siege": "Вартовий п’ятитижневої облоги",
+"The gate had cracks. By midsummer it had none worth singing about.": "Брама мала тріщини. До середини літа не лишилося жодної, вартої пісні.",
+"Scrum Master for 11 developers and designers and 4 stakeholders in a hardening sprint. Merged 26 feature and bug-fix requests and wrote fixes himself.": "Scrum Master для 11 розробників і дизайнерів та 4 зацікавлених сторін у спринті стабілізації. Влив 26 запитів із новими функціями та виправленнями й сам писав виправлення.",
+"Reward: A gate that holds": "Нагорода: брама, що тримається",
+"Resurrection Before the Seventh Night": "Воскресіння до сьомої ночі",
+"The site lay cold. He found the pulse in the logs.": "Сайт лежав холодний. Він намацав пульс у логах.",
+"Got a client’s broken production website working again in under a week.": "Повернув до життя зламаний робочий сайт клієнта менш ніж за тиждень.",
+"Reward: One grateful kingdom": "Нагорода: одне вдячне королівство",
+"The spellbook": "Книга заклять",
+"Six schools of magic. The true name of each spell is in red.": "Шість шкіл магії. Справжнє ім’я кожного закляття записано червоним.",
+"Runes": "Руни",
+"Sigil of True Names: ": "Печатка істинних імен: ",
+"Every creature must state its type before entering.": "Кожна істота мусить назвати свій тип, перш ніж увійти.",
+"Wild Surge: ": "Дикий сплеск: ",
+"Powerful, ancient, occasionally [object Object].": "Могутній, давній, часом [object Object].",
+"Serpent Pact: ": "Зміїна угода: ",
+"A patient snake that automates the boring dungeons.": "Терпляча змія, що сама проходить нудні підземелля.",
+"Speak with Tables: ": "Розмова з таблицями: ",
+"They remember everything. Ask politely, with an index.": "Вони пам’ятають усе. Питай чемно й з індексом.",
+"Borrowed Tongues: ": "Позичені наріччя: ",
+"Working knowledge, for quests in older lands.": "Робочі знання для походів у старші землі.",
+"Illusion": "Ілюзія",
+"Mirror Image: ": "Дзеркальний образ: ",
+"The page changes; only what must change is redrawn.": "Сторінка змінюється, та перемальовується лише потрібне.",
+"Pocket Portal: ": "Кишеньковий портал: ",
+"The same magic, now fitting in a traveller’s pocket.": "Та сама магія, що вміщається в кишеню мандрівника.",
+"Scrying Pool: ": "Озеро видінь: ",
+"Shows distant data and knows when the water is stale.": "Показує далекі дані й знає, коли вода застоялася.",
+"Swift Disguise: ": "Швидке перевтілення: ",
+"A new robe in moments, one utility at a time.": "Нова мантія за мить, клас за класом.",
+"Conjuration": "Прикликання",
+"Summon Server: ": "Прикликати сервер: ",
+"It rises, listens on a port and awaits orders.": "Він постає, слухає порт і чекає наказів.",
+"Quickened Gate: ": "Прудка брама: ",
+"A doorway with its own documentation.": "Двері з власною документацією.",
+"Arcane Lock: ": "Чародійний замок: ",
+"OAuth 2.0, JWT, role-based access": "OAuth 2.0, JWT, доступ за ролями",
+"Opens for the right face, and only as far as allowed.": "Відчиняється лише тому, кому слід, і лише настільки, наскільки можна.",
+"Vaults": "Скарбниці",
+"The Elephant’s Oath: ": "Клятва слона: ",
+"It never forgets, and never half-remembers.": "Він нічого не забуває й нічого не пам’ятає наполовину.",
+"Shapeless Chest: ": "Безформна скриня: ",
+"Vessels for every size of treasure.": "Посудини для скарбів будь-якого розміру.",
+"Prismatic Blueprint: ": "Призматичне креслення: ",
+"Prisma, data modelling": "Prisma, моделювання даних",
+"Draws the vault before a single stone is laid.": "Малює скарбницю ще до першого каменя.",
+"Rituals": "Ритуали",
+"Demiplane in a Bottle: ": "Світ у пляшці: ",
+"Works on every machine, because the machine is inside.": "Працює на кожній машині, бо машина всередині.",
+"Self-Casting Ritual: ": "Самочинний ритуал: ",
+"Performs the rites while the party sleeps.": "Править обряди, поки загін спить.",
+"Turn Back Time: ": "Повернути час: ",
+"No mistake is final. Some are just embarrassing.": "Жодна помилка не остаточна. Деякі просто соромні.",
+"Call the Fox: ": "Поклик лисиці: ",
+"A clever familiar. He checks everything it brings home.": "Кмітлива помічниця. Він перевіряє все, що вона приносить додому.",
+"Command": "Проводирство",
+"Council of the Sprint: ": "Рада спринту: ",
+"Scrum, project planning": "Scrum, планування проєктів",
+"Two weeks of order carved out of chaos.": "Два тижні ладу, витесані з хаосу.",
+"Foresight: ": "Передбачення: ",
+"Risk analysis, requirements": "Аналіз ризиків, вимоги",
+"Sees the trap while it is still a bullet point.": "Бачить пастку, поки вона ще рядок у списку.",
+"Detect Flaw: ": "Виявити ваду: ",
+"Code review": "Рев’ю коду",
+"Finds the crack and is kind to the mason.": "Знаходить тріщину й не ображає муляра.",
+"Calm Stakeholder: ": "Заспокоїти замовника: ",
+"Client communication": "Спілкування з клієнтами",
+"Works in Finnish and English. No saving throw.": "Діє фінською та англійською. Порятунку від нього немає.",
+"Quest log": "Журнал квестів",
+"Newest first, with the titles and dates mortals use.": "Спершу найновіші, з посадами й датами, якими користуються смертні.",
+"Architect of the Sealed Kingdom": "Архітектор Запечатаного королівства",
+"Architecture Lead, Project Manager and Full-Stack Developer, theFIRMA": "Провідний архітектор, керівник проєкту й full-stack розробник, theFIRMA",
+"Since July 2026": "Від липня 2026",
+"Leads Tarume, a client project under NDA: architecture, planning, Scrum, client communication and full-stack development. The scroll is sealed; ask about the craft, not the kingdom.": "Керує Tarume, клієнтським проєктом під NDA: архітектура, планування, Scrum, спілкування з клієнтом і full-stack розробка. Сувій запечатано, тож питай про ремесло, а не про королівство.",
+"Keeper of the Apprentices": "Наставник учнів",
+"Tech Lead and Full-Stack Mentor, theFIRMA": "Техлід і full-stack ментор, theFIRMA",
+"Leads 2–4 tech mentors in an office of around 200 students a year. Built its shared npm project template, a code review bot and a GitLab activity tracker.": "Керує 2–4 технічними менторами в офісі, через який проходить близько 200 студентів на рік. Створив для нього спільний npm-шаблон проєктів, бота для рев’ю коду й трекер активності в GitLab.",
+"Warden of the Gate": "Вартовий брами",
+"May to June 2026": "Травень – червень 2026",
+"Led a five-week hardening sprint on a React, Node.js and PostgreSQL platform. Wrote the project plan, risk analysis and handover, and introduced test-first task handling.": "Провів п’ятитижневий спринт стабілізації платформи на React, Node.js і PostgreSQL. Написав план проєкту, аналіз ризиків і документи для передачі та запровадив підхід «спершу тести».",
+"Journeyman of the Guild": "Підмайстер гільдії",
+"Developer, internships and project work, theFIRMA": "Розробник, стажування та проєктна робота, theFIRMA",
+"2024 to 2026": "2024–2026",
+"Features, interface and localisation for EntreFox, an EU-funded mobile app for entrepreneurs aged 55+. Database and backend API for an internal learning app.": "Функції, інтерфейс і локалізація EntreFox, мобільного застосунку для підприємців від 55 років, який фінансує ЄС. База даних і серверний API для внутрішнього навчального застосунку.",
+"Sword for Hire": "Найманий меч",
+"Freelance Software Developer, Upwork": "Розробник-фрилансер, Upwork",
+"2025 to August 2026": "2025 – серпень 2026",
+"Web solutions, backend integrations and performance improvements for clients across the sea.": "Вебрішення, серверні інтеграції та пришвидшення роботи сайтів для клієнтів з-за моря.",
+"Bridge-Walker": "Той, хто ходить мостом",
+"Ukrainian–Finnish Interpreter, Youpret": "Українсько-фінський перекладач, Youpret",
+"November 2023 to August 2026": "Листопад 2023 – серпень 2026",
+"3,000+ hours in rooms where one wrong word mattered.": "Понад 3000 годин у кімнатах, де важило кожне хибне слово.",
+"First Command": "Перше командування",
+"Project Manager and Full-Stack Developer (internship), Ademi Oy": "Керівник проєкту й full-stack розробник (стажування), Ademi Oy",
+"January to May 2022": "Січень – травень 2022",
+"Led a small team that built a website from design to production with JavaScript and PHP.": "Керував невеликою командою, яка створила сайт на JavaScript і PHP від дизайну до запуску.",
+"Lamplighter of the Theatre": "Ліхтарник театру",
+"IT Manager (volunteer), Albatros Ry": "ІТ-менеджер (волонтер), Albatros Ry",
+"August 2018 to August 2022": "Серпень 2018 – серпень 2022",
+"Ran the WordPress website, technical support and IT for a theatre organisation. Level one began here.": "Вів сайт на WordPress, технічну підтримку та ІТ театральної організації. Тут почався перший рівень.",
+"Artifacts he forged": "Викувані артефакти",
+"Pick one up. Most of them come with the recipe.": "Візьми будь-який до рук. До більшості додано рецепт.",
+"Gauntlet of Fair Judgement": "Рукавиця справедливого суду",
+"Review-Maker. Node.js, Express, SQLite, Discord and GitLab APIs": "Review-Maker. Node.js, Express, SQLite, API Discord і GitLab",
+"A bot and dashboard that assign code reviews and balance reviewer workload. Used by a Scrum team at Turku UAS.": "Бот і панель, що розподіляють рев’ю коду й вирівнюють навантаження рецензентів. Ними користується Scrum-команда в Turku UAS.",
+"Chameleon Seal": "Печатка хамелеона",
+"A desktop app for Windows and Linux that searches 3,000+ brand icons and applies them to shortcuts.": "Програма для Windows і Linux, що шукає серед 3000+ іконок брендів і ставить їх на ярлики.",
+"Lens of the Second World": "Лінза другого світу",
+"theMOLFARS digital twin. Python, FastAPI, PostgreSQL, three.js": "Цифровий двійник theMOLFARS. Python, FastAPI, PostgreSQL, three.js",
+"The boiler keep, walkable in a browser. Team project for the Valmet challenge.": "Котельна твердиня, якою можна пройтися в браузері. Командний проєкт для завдання Valmet.",
+"Boots of Many Roads": "Чоботи багатьох доріг",
+"Net Merge for Decky. Steam Deck plugin": "Net Merge for Decky. Плагін для Steam Deck",
+"Runs net-merge on the Steam Deck, so Wi-Fi, Ethernet and a tethered phone carry downloads together.": "Запускає net-merge на Steam Deck, тож Wi-Fi, кабель і під’єднаний телефон качають разом.",
+"Satchel of Endless Mods": "Торба нескінченних модів",
+"Decky Mods. Steam Deck plugin, in beta": "Decky Mods. Плагін для Steam Deck, бета-версія",
+"Finds, installs and toggles Nexus Mods from Gaming Mode. Built with AI, tested by hand on real hardware.": "Знаходить, ставить і вмикає моди з Nexus Mods просто в ігровому режимі. Створено з ШІ, перевірено руками на справжньому залізі.",
+"The Unspoken Oracle": "Мовчазний оракул",
+"A capstone for a research lab: trains medical imaging models without moving patient data. Project manager and developer; led the interface team and designed the database.": "Підсумковий проєкт для дослідницької лабораторії: навчає моделі для медичних зображень, не переміщуючи даних пацієнтів. Керівник проєкту й розробник, очолював команду інтерфейсу та спроєктував базу даних.",
+"Code": "Код",
+"Demo video": "Демовідео",
+"Academies and seals": "Академії та печатки",
+"Bachelor of Engineering, ICT.": "Бакалавр інженерії, ІКТ.",
+" Turku University of Applied Sciences, 2023 to now, expected 2027. Software engineering and project management.": " Університет прикладних наук Турку, від 2023, випуск очікується у 2027. Програмна інженерія та управління проєктами.",
+"Foundation Certificate in Project Management.": "Базовий сертифікат з управління проєктами.",
+" University of Helsinki, 2025.": " Гельсінський університет, 2025.",
+"WordPress Specialist Course.": "Курс фахівця з WordPress.",
+"Vocational Qualification in ICT.": "Професійна кваліфікація в ІКТ.",
+" Turku Vocational Institute, 2019 to 2022.": " Професійний інститут Турку (TAI), 2019–2022.",
+"Tongues": "Мови",
+"Ukrainian": "Українська",
+"Russian": "Російська",
+"Finnish": "Фінська",
+"English": "Англійська",
+", native": ", рідна",
+", native level": ", на рівні рідної",
+", fluent": ", вільно",
+"Sworn witnesses.": "Свідки під присягою.",
+" Written recommendations from theFIRMA (2025, 2026) and a Turku UAS research lab (2026), available on request.": " Письмові рекомендації від theFIRMA (2025, 2026) і дослідницької лабораторії Turku UAS (2026), надаються на запит.",
+"Need a sorcerer in the party?": "Потрібен чаклун у загін?",
+"Ravens are fed and rested. Tell him what needs building, or what is on fire.": "Круки ситі й відпочилі. Розкажи, що треба збудувати або що вже горить.",
+"Portfolio for mortals": "Портфоліо для смертних",
+" check": " перевірка",
+"against": "проти",
+"Critical success! ": "Критичний успіх! ",
+"Natural one. ": "Чиста одиниця. ",
+"Success. ": "Успіх. ",
+"Failure. ": "Провал. ",
+"A sorcerer with a glowing staff and a fox companion under the northern lights, a castle behind": "Чаклун із сяйливим посохом і лисицею під північним сяйвом, позаду замок"
+};
+let lang='en',last;const t=s=>lang=='uk'?UK[s]??s.replace(s.trim(),UK[s.trim()]??s.trim()):s;
+const ST=[['Architecture',16,'Architecture lead on a commercial client project','A clean boundary appears between two modules. Nobody cries.','The diagram has gained a box labelled “misc”.'],
+['Spellcraft',17,'Full-stack work in TypeScript, React, Node.js and PostgreSQL','It compiles on the first try. Bards will not believe it.','A semicolon goblin steals your afternoon.'],
+['Diplomacy',18,'3,000+ hours of professional interpreting','The client and the developers now want the same thing.','“Just one small change,” whispers the stakeholder.'],
+['Leadership',17,'Team output grew from 3–5 to 20+ features a month','The party moves as one. The board turns green.','The daily stand-up enters its second hour.'],
+['Bug hunting',15,'Revived a broken production site in under a week','The root cause steps out of the shadows, hands raised.','It works on your machine. Only there.'],
+['Stamina',16,'Built a digital twin in a 48-hour hackathon','Hour 47. Still standing. Still committing.','The coffee vessel is empty. Take a short rest.']];
+const mod=s=>Math.floor((s-10)/2);
+$('st').innerHTML=ST.map((s,i)=>`<button data-i="${i}"><strong>${s[1]}</strong><h3><span class="n">${s[0]}</span> +${mod(s[1])}</h3><span>${s[2]}</span></button>`).join('');
+$('st').onclick=e=>{const b=e.target.closest('button');if(!b)return;last=[b.dataset.i,1+Math.floor(Math.random()*20)];
+ $('num').textContent=last[1];const d=$('die');d.classList.remove('go');void d.getBoundingClientRect();d.classList.add('go');tell()};
+function tell(){if(!last){$('say').textContent=t('The d20 waits.');return}
+ const s=ST[last[0]],n=last[1],m=mod(s[1]),ok=n==20||n>1&&n+m>=12;
+ $('say').textContent=`${t(s[0])},${t(' check')}: ${n} + ${m} = ${n+m} ${t('against')} 12. ${t(n==20?'Critical success! ':n==1?'Natural one. ':ok?'Success. ':'Failure. ')}${t(ok?s[3]:s[4])}`}
+const art={
+twin:'<rect width="300" height="170" fill="#0b2a3a"/><path d="M0 140H300V170H0Z" fill="#071c28"/><path d="M60 140V62q0-24 32-24t32 24v78Z" fill="#c9793f"/><path d="M94 38q30 0 30 24v78H94Z" fill="#8f4f26"/><circle cx="92" cy="92" r="14" fill="#ffd66b"/><path d="M92 92l8-8" stroke="#3a1d0c" stroke-width="3"/><path d="M124 74h26v66M60 110H34V60" stroke="#c9793f" stroke-width="9" fill="none"/><g fill="none" stroke="#7ff0b8" stroke-width="2.5"><path d="M176 140V62q0-24 32-24t32 24v78ZM176 88h64M176 114h64M208 38v102M192 42v98M224 42v98M240 74h26v66"/><circle cx="208" cy="92" r="14"/></g><path d="M150 20v130" stroke="#e8eefc" stroke-width="2" stroke-dasharray="5 7"/>',
+forge:'<rect width="300" height="170" fill="#4a1626"/><circle cx="150" cy="112" r="92" fill="#8f2d2d"/><circle cx="150" cy="112" r="56" fill="#d9562f"/><path d="M84 92h122q26 0 34-16v28q-24 6-52 6l-10 24h18v18H104v-18h18l-10-24q-28 0-28-18Z" fill="#1b2142"/><path d="M84 92h122q26 0 34-16v8q-10 16-34 16H84Z" fill="#5a6cab"/><path d="M160 84l50-60" stroke="#8a5a34" stroke-width="10"/><path d="M138 62l36 30 14-17-36-30Z" transform="translate(-6 -2)" fill="#c6d2f2"/><g fill="#ffd66b"><path d="M120 74l-26-20 20 26ZM112 86l-36-6 34 12ZM136 64l-8-34 0 36Z"/><circle cx="70" cy="50" r="4"/><circle cx="50" cy="84" r="3"/><circle cx="104" cy="26" r="3"/></g>',
+cup:'<rect width="300" height="170" fill="#1c2f6e"/><g fill="#2c4699"><path d="M150 80 20 0h50ZM150 80 110 0h40ZM150 80 190 0h40ZM150 80 280 0h20v30ZM150 80 0 60v50ZM150 80 300 80v44Z"/></g><path d="M104 30h92q0 66-46 70q-46-4-46-70Z" fill="#ffd66b"/><path d="M150 30h46q0 66-46 70Z" fill="#dc9f2e"/><path d="M106 42H82q0 34 36 38M194 42h24q0 34-36 38" fill="none" stroke="#ffd66b" stroke-width="8"/><path d="M143 98h14v24h-14Z" fill="#dc9f2e"/><path d="M118 122h64l8 24h-80Z" fill="#8b2b4a"/><path d="M137 54l-12 11 12 11M163 54l12 11-12 11" fill="none" stroke="#6b3d08" stroke-width="5"/>',
+voice:'<rect width="300" height="170" fill="#174a5c"/><path d="M0 120h70v50H0ZM230 120h70v50h-70Z" fill="#0c2a3a"/><path d="M0 170V60h12V48h10v12h12V48h10v12h14v110Z" fill="#e8eefc"/><path d="M300 170V60h-12V48h-10v12h-12V48h-10v12h-14v110Z" fill="#ffd66b"/><path d="M58 122Q150 74 242 122v16Q150 92 58 138Z" fill="#8a5a34"/><path d="M58 122Q150 74 242 122" stroke="#d9a066" stroke-width="5" fill="none"/><circle cx="150" cy="66" r="10" fill="#e9b999"/><path d="M136 100q0-24 14-24t14 24Z" fill="#a23a5b"/><path d="M64 20h58v30H98l-8 12-4-12H64Z" fill="#e8eefc"/><path d="M236 20h-58v30h24l8 12 4-12h22Z" fill="#ffd66b"/><path d="M74 31h38M74 40h24M188 31h38M188 40h24" stroke="#174a5c" stroke-width="4"/>',
+siege:'<rect width="300" height="170" fill="#26415e"/><path d="M0 120Q150 96 300 120V170H0Z" fill="#12233a"/><path d="M80 132V50h14V36h16v14h16V36h16v14h16V36h16v14h16V36h16v14h14v82Z" fill="#9fb2d6"/><path d="M150 132V50h16V36h10v14h16V36h16v14h12v82Z" fill="#7288b3"/><path d="M128 132v-32q0-22 22-22t22 22v32Z" fill="#1b2142"/><path d="M136 132V88M150 132V80M164 132V88M128 108h44" stroke="#5a6cab" stroke-width="4"/><g fill="#ff7350" stroke="#ffe9dc" stroke-width="3"><path d="M30 104h34v20q0 18-17 26q-17-8-17-26ZM88 112h34v20q0 18-17 26q-17-8-17-26ZM178 112h34v20q0 18-17 26q-17-8-17-26ZM236 104h34v20q0 18-17 26q-17-8-17-26Z"/></g>',
+rise:'<rect width="300" height="170" fill="#0f3d38"/><g fill="#1f6b5c"><path d="M150 90 60 0h40ZM150 90 140 0h34ZM150 90 216 0h46ZM150 90 0 30v36ZM150 90 300 34v40Z"/></g><path d="M96 34h108q8 0 8 8v64q0 8-8 8H96q-8 0-8-8V42q0-8 8-8Z" fill="#e8eefc"/><path d="M98 44h104v60H98Z" fill="#12233a"/><path d="M104 78h26l8-18 14 34 10-24 6 8h28" fill="none" stroke="#7ff0b8" stroke-width="5"/><path d="M142 114h16v14h-16ZM120 128h60v8h-60Z" fill="#9fb2d6"/><path d="M0 146Q80 128 150 144T300 142V170H0Z" fill="#071f1d"/><path d="M80 62Q40 40 24 66Q50 66 50 80Q64 78 82 92ZM220 62Q260 40 276 66Q250 66 250 80Q236 78 218 92Z" fill="#ffd66b"/>'};
+const CD=[['twin','#ffd66b','Legendary','Since AI Hackathon, 2026','The Twin of the Boiler Keep','In two days and nights they gave a room of iron a second soul.','Built an interactive digital twin from a raw 3D scan of a Valmet boiler room with team theMOLFARS, writing most of the code. It frames 414 objects, routes to the faulty device and diagnoses it with an AI copilot that cites its evidence.','48 hours, 414 objects'],
+['forge','#ffd66b','Legendary','theFIRMA, 2026','The Ever-Quickening Forge','He did not swing the hammer faster. He rebuilt the forge.','Leads Tarume, a commercial client project under NDA. Team output grew from 3–5 to 20+ features a month, and the project runs over a month ahead of schedule.','20+ features each moon'],
+['cup','#ff9b7f','Epic','theFIRMA, 2026','Champion of the Vibe Tourney','Many prompted. One trophy left the arena, and it left with him.','Winner of theFIRMA Vibe-Coding Competition, working with Claude Code and Gemini.','One golden trophy'],
+['voice','#ff9b7f','Epic','Youpret, 2023 to 2026','The Voice Between Realms','Two peoples, one bridge, no word dropped in the river.','3,000+ hours of Ukrainian–Finnish interpreting for healthcare, social services and government clients: confidential, high-pressure talks where accuracy mattered.','Trust in every room'],
+['siege','#7ff0b8','Rare','Project Gate 2.0, 2026','Warden of the Five-Week Siege','The gate had cracks. By midsummer it had none worth singing about.','Scrum Master for 11 developers and designers and 4 stakeholders in a hardening sprint. Merged 26 feature and bug-fix requests and wrote fixes himself.','A gate that holds'],
+['rise','#7ff0b8','Rare','theFIRMA','Resurrection Before the Seventh Night','The site lay cold. He found the pulse in the logs.','Got a client’s broken production website working again in under a week.','One grateful kingdom']];
+$('cd').innerHTML=CD.map(c=>`<article class="card" style="--c:${c[1]}"><svg viewBox="0 0 300 170" aria-hidden="true">${art[c[0]]}</svg><div><p class="r"><span>${c[2]}</span><span>${c[3]}</span></p><h3>${c[4]}</h3><p><i>${c[5]}</i></p><p>${c[6]}</p><p class="rw">Reward: ${c[7]}</p></div></article>`).join('');
+const SC=[['Runes','M8 30V4l18 10-18 8',[['Sigil of True Names','TypeScript','Every creature must state its type before entering.'],['Wild Surge','JavaScript','Powerful, ancient, occasionally [object Object].'],['Serpent Pact','Python','A patient snake that automates the boring dungeons.'],['Speak with Tables','SQL','They remember everything. Ask politely, with an index.'],['Borrowed Tongues','C#, PHP','Working knowledge, for quests in older lands.']]],
+['Illusion','M2 17Q17 0 32 17Q17 34 2 17ZM17 12v10',[['Mirror Image','React','The page changes; only what must change is redrawn.'],['Pocket Portal','React Native','The same magic, now fitting in a traveller’s pocket.'],['Scrying Pool','TanStack Query','Shows distant data and knows when the water is stale.'],['Swift Disguise','Tailwind CSS, HTML, CSS','A new robe in moments, one utility at a time.']]],
+['Conjuration','M17 2l5 11 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1Z',[['Summon Server','Node.js, Express','It rises, listens on a port and awaits orders.'],['Quickened Gate','FastAPI, REST APIs','A doorway with its own documentation.'],['Arcane Lock','OAuth 2.0, JWT, role-based access','Opens for the right face, and only as far as allowed.']]],
+['Vaults','M4 30V12L17 3l13 9v18ZM13 30V19h8v11',[['The Elephant’s Oath','PostgreSQL','It never forgets, and never half-remembers.'],['Shapeless Chest','MongoDB, MySQL, SQLite','Vessels for every size of treasure.'],['Prismatic Blueprint','Prisma, data modelling','Draws the vault before a single stone is laid.']]],
+['Rituals','M10 3h14M12 3v9L4 30h26l-8-18V3',[['Demiplane in a Bottle','Docker','Works on every machine, because the machine is inside.'],['Self-Casting Ritual','GitLab CI/CD, GitHub Actions','Performs the rites while the party sleeps.'],['Turn Back Time','Git, Linux','No mistake is final. Some are just embarrassing.'],['Call the Fox','Claude Code','A clever familiar. He checks everything it brings home.']]],
+['Command','M6 32V3M6 5h22l-6 7 6 7H6',[['Council of the Sprint','Scrum, project planning','Two weeks of order carved out of chaos.'],['Foresight','Risk analysis, requirements','Sees the trap while it is still a bullet point.'],['Detect Flaw','Code review','Finds the crack and is kind to the mason.'],['Calm Stakeholder','Client communication','Works in Finnish and English. No saving throw.']]]];
+$('sc').innerHTML=SC.map(s=>`<section><h3><svg viewBox="0 0 34 34" fill="none" stroke="#a3264b" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="${s[1]}"/></svg>${s[0]}</h3><dl>${s[2].map(x=>`<div><dt>${x[0]}: <em>${x[1]}</em></dt><dd>${x[2]}</dd></div>`).join('')}</dl></section>`).join('');
+const Q=[['Architect of the Sealed Kingdom','Architecture Lead, Project Manager and Full-Stack Developer, theFIRMA','Since July 2026','Leads Tarume, a client project under NDA: architecture, planning, Scrum, client communication and full-stack development. The scroll is sealed; ask about the craft, not the kingdom.'],
+['Keeper of the Apprentices','Tech Lead and Full-Stack Mentor, theFIRMA','Since July 2026','Leads 2–4 tech mentors in an office of around 200 students a year. Built its shared npm project template, a code review bot and a GitLab activity tracker.'],
+['Warden of the Gate','Scrum Master, Project Gate 2.0','May to June 2026','Led a five-week hardening sprint on a React, Node.js and PostgreSQL platform. Wrote the project plan, risk analysis and handover, and introduced test-first task handling.'],
+['Journeyman of the Guild','Developer, internships and project work, theFIRMA','2024 to 2026','Features, interface and localisation for EntreFox, an EU-funded mobile app for entrepreneurs aged 55+. Database and backend API for an internal learning app.'],
+['Sword for Hire','Freelance Software Developer, Upwork','2025 to August 2026','Web solutions, backend integrations and performance improvements for clients across the sea.'],
+['Bridge-Walker','Ukrainian–Finnish Interpreter, Youpret','November 2023 to August 2026','3,000+ hours in rooms where one wrong word mattered.'],
+['First Command','Project Manager and Full-Stack Developer (internship), Ademi Oy','January to May 2022','Led a small team that built a website from design to production with JavaScript and PHP.'],
+['Lamplighter of the Theatre','IT Manager (volunteer), Albatros Ry','August 2018 to August 2022','Ran the WordPress website, technical support and IT for a theatre organisation. Level one began here.']];
+$('ql').innerHTML=Q.map(q=>`<li><h3>${q[0]}</h3><p><b>${q[1]}</b><br>${q[2]}</p><p>${q[3]}</p></li>`).join('');
+const G='https://github.com/',AR=[['Gauntlet of Fair Judgement','Review-Maker','Node.js, Express, SQLite, Discord and GitLab APIs','A bot and dashboard that assign code reviews and balance reviewer workload. Used by a Scrum team at Turku UAS.',[['Code',G+'Artur-Nayman/Review-Maker']]],
+['Chameleon Seal','Icon Changer','Electron, React, Vite','A desktop app for Windows and Linux that searches 3,000+ brand icons and applies them to shortcuts.',[['Code',G+'Artur-Nayman/icon_changer']]],
+['Lens of the Second World','theMOLFARS digital twin','Python, FastAPI, PostgreSQL, three.js','The boiler keep, walkable in a browser. Team project for the Valmet challenge.',[['Code',G+'huziichuk/theMOLFARS'],['Demo video','https://www.youtube.com/watch?v=LDGyUFWgfd8']]],
+['Boots of Many Roads','Net Merge for Decky','Steam Deck plugin','Runs net-merge on the Steam Deck, so Wi-Fi, Ethernet and a tethered phone carry downloads together.',[['Code',G+'Artur-Nayman/decky-net-merge']]],
+['Satchel of Endless Mods','Decky Mods','Steam Deck plugin, in beta','Finds, installs and toggles Nexus Mods from Gaming Mode. Built with AI, tested by hand on real hardware.',[['Code',G+'Artur-Nayman/decky-mods']]],
+['The Unspoken Oracle','SA-FLaaS','Python, React, TypeScript, SQLAlchemy','A capstone for a research lab: trains medical imaging models without moving patient data. Project manager and developer; led the interface team and designed the database.',[]]];
+$('ar').innerHTML=AR.map(a=>`<article><h3>${a[0]}</h3><p class="k">${a[1]}. ${a[2]}</p><p>${a[3]}</p>${a[4].map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('&emsp;')}</article>`).join('');
+const nodes=[],tw=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+while(tw.nextNode()){const n=tw.currentNode;if(n.data.trim()&&!n.parentElement.closest('script,style,.lang,#say,#die'))nodes.push([n,n.data])}
+const scene=$('scene'),alt=scene.getAttribute('aria-label');
+function setLang(l){lang=l;document.documentElement.lang=l;for(const[n,s]of nodes)n.data=t(s);scene.setAttribute('aria-label',t(alt));tell();
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));try{localStorage.setItem('lang',l)}catch{}}
+document.querySelector('.lang').onclick=e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)};
+let saved;try{saved=localStorage.getItem('lang')}catch{}if(saved=='uk')setLang('uk');
+}</script></body></html>

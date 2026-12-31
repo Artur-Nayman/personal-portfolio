@@ -1267,3 +1267,36 @@ main {
   .social-list { justify-content: center; }
   .timeline-text { max-width: 700px; }
 }
+
+/*-----------------------------------*\
+  #UNIVERSE SWITCH
+\*-----------------------------------*/
+
+@keyframes portal{from{clip-path:circle(0 at 90% 8%)}to{clip-path:circle(150% at 90% 8%)}}
+::view-transition-old(root){animation:none}::view-transition-new(root){animation:portal .7s ease-in-out}
+@media (prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}
+
+.universe-link {
+  position: fixed;
+  right: 16px;
+  bottom: 80px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--jet);
+  background: var(--eerie-black-2);
+  color: var(--orange-yellow-crayola);
+  font-family: var(--ff-poppins);
+  font-size: 14px;
+  box-shadow: 0 8px 24px hsla(0, 0%, 0%, 0.5);
+}
+
+.universe-link:hover,
+.universe-link:focus-visible { background: var(--jet); }
+
+@media (min-width: 1024px) {
+  .universe-link { bottom: 24px; right: 24px; }
+}
